@@ -1,0 +1,1 @@
+window.ACTIVITY = 'Get dressed';

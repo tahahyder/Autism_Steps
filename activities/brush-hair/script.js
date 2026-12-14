@@ -1,0 +1,1 @@
+window.ACTIVITY = 'Brush hair';

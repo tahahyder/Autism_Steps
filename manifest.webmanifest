@@ -1,0 +1,18 @@
+{
+  "name": "My Daily Steps",
+  "short_name": "Daily Steps",
+  "description": "A calm picture game for daily routines, life skills, and early learning.",
+  "start_url": "./My Daily Steps.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#e8eff0",
+  "theme_color": "#2f7d6d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

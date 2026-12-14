@@ -1,0 +1,1 @@
+window.ACTIVITY = 'Eat breakfast';

@@ -1,0 +1,1 @@
+window.ACTIVITY = 'Tidy up';
